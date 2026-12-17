@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aurora — Мессенджер нового поколения</title>
+<title>Azerta — Мессенджер нового поколения</title>
 <style>
   * {
     margin: 0;
@@ -29,7 +29,6 @@
     line-height: 1.6;
   }
 
-  /* Aurora background glow */
   body::before {
     content: '';
     position: fixed;
@@ -47,7 +46,6 @@
     100% { transform: scale(1.2) rotate(5deg); }
   }
 
-  /* NAV */
   nav {
     position: fixed;
     top: 0;
@@ -99,11 +97,8 @@
     transition: color 0.3s;
   }
 
-  .nav-links a:hover {
-    color: var(--text);
-  }
+  .nav-links a:hover { color: var(--text); }
 
-  /* BUTTONS */
   .btn {
     padding: 12px 26px;
     border-radius: 12px;
@@ -138,7 +133,6 @@
     border-color: var(--primary);
   }
 
-  /* HERO */
   .hero {
     min-height: 100vh;
     display: flex;
@@ -199,7 +193,6 @@
     to { opacity: 1; transform: translateY(0); }
   }
 
-  /* PHONE MOCKUP */
   .phone-wrap {
     margin-top: 80px;
     perspective: 1000px;
@@ -257,15 +250,8 @@
     color: white;
   }
 
-  .chat-name {
-    font-weight: 600;
-    font-size: 14px;
-  }
-
-  .chat-status {
-    font-size: 11px;
-    color: var(--secondary);
-  }
+  .chat-name { font-weight: 600; font-size: 14px; }
+  .chat-status { font-size: 11px; color: var(--secondary); }
 
   .messages {
     flex: 1;
@@ -303,7 +289,6 @@
   .msg:nth-child(3) { animation-delay: 1.2s; }
   .msg:nth-child(4) { animation-delay: 1.5s; }
 
-  /* FEATURES */
   section {
     padding: 100px 60px;
     max-width: 1200px;
@@ -363,18 +348,9 @@
     box-shadow: 0 8px 24px rgba(124, 92, 255, 0.4);
   }
 
-  .feature h3 {
-    font-size: 20px;
-    margin-bottom: 10px;
-    font-weight: 700;
-  }
+  .feature h3 { font-size: 20px; margin-bottom: 10px; font-weight: 700; }
+  .feature p { color: var(--muted); font-size: 15px; }
 
-  .feature p {
-    color: var(--muted);
-    font-size: 15px;
-  }
-
-  /* DOWNLOAD */
   .download {
     text-align: center;
     padding: 100px 40px;
@@ -403,9 +379,7 @@
     z-index: -1;
   }
 
-  @keyframes rotate {
-    to { transform: rotate(360deg); }
-  }
+  @keyframes rotate { to { transform: rotate(360deg); } }
 
   .download h2 {
     font-size: clamp(28px, 4vw, 44px);
@@ -417,6 +391,13 @@
     color: var(--muted);
     margin-bottom: 40px;
     font-size: 17px;
+  }
+
+  .download-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
   }
 
   .web-btn {
@@ -452,13 +433,33 @@
     box-shadow: 0 25px 70px rgba(124, 92, 255, 0.7);
   }
 
-  .web-btn:hover::before {
-    left: 100%;
+  .web-btn:hover::before { left: 100%; }
+
+  .web-btn span { font-size: 26px; }
+
+  .apk-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 40px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(124, 92, 255, 0.4);
+    color: var(--text);
+    text-decoration: none;
+    border-radius: 18px;
+    font-size: 18px;
+    font-weight: 700;
+    transition: all 0.3s;
   }
 
-  .web-btn span {
-    font-size: 26px;
+  .apk-btn:hover {
+    transform: translateY(-4px) scale(1.02);
+    background: rgba(124, 92, 255, 0.15);
+    border-color: var(--primary);
+    box-shadow: 0 20px 60px rgba(124, 92, 255, 0.4);
   }
+
+  .apk-btn span { font-size: 26px; }
 
   .web-url {
     margin-top: 24px;
@@ -483,7 +484,6 @@
     font-size: 13px;
   }
 
-  /* FOOTER */
   footer {
     padding: 50px 60px 30px;
     border-top: 1px solid rgba(124, 92, 255, 0.15);
@@ -512,38 +512,15 @@
     transition: color 0.3s;
   }
 
-  .footer-links a:hover {
-    color: var(--secondary);
-  }
+  .footer-links a:hover { color: var(--secondary); }
 
-  /* MOBILE */
   @media (max-width: 768px) {
-    nav {
-      padding: 16px 24px;
-    }
-
-    .nav-links {
-      display: none;
-    }
-
-    section {
-      padding: 70px 24px;
-    }
-
-    .phone {
-      width: 280px;
-      height: 560px;
-      transform: none;
-    }
-
-    .download-card {
-      padding: 50px 24px;
-    }
-
-    .web-btn {
-      padding: 16px 28px;
-      font-size: 16px;
-    }
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    section { padding: 70px 24px; }
+    .phone { width: 280px; height: 560px; transform: none; }
+    .download-card { padding: 50px 24px; }
+    .web-btn, .apk-btn { padding: 16px 28px; font-size: 16px; width: 100%; justify-content: center; }
   }
 </style>
 </head>
@@ -552,27 +529,26 @@
 <nav>
   <div class="logo">
     <div class="logo-icon">🌌</div>
-    Aurora
+    Azerta
   </div>
   <ul class="nav-links">
     <li><a href="#features">Возможности</a></li>
-    <li><a href="#download">Открыть</a></li>
-    <li><a href="#">Поддержка</a></li>
+    <li><a href="#download">Скачать</a></li>
+    <li><a href="https://artemvkmoroz-ux.github.io/azerta/" target="_blank">Поддержка</a></li>
   </ul>
-  <a href="https://family-chat-vscp.onrender.com" target="_blank" class="btn btn-primary">Открыть в браузере</a>
+  <a href="https://artemvkmoroz-ux.github.io/azerta/" target="_blank" class="btn btn-primary">Открыть в браузере</a>
 </nav>
 
-<!-- HERO -->
 <section class="hero">
-  <div class="badge">✨ Веб-версия уже доступна</div>
+  <div class="badge">✨ Веб-версия и APK уже доступны</div>
   <h1>
     Общайся <span class="gradient">ярко</span><br>
-    с Aurora
+    с Azerta
   </h1>
   <p>Быстрый, безопасный и невероятно красивый мессенджер. Шифрование end-to-end, облачные чаты и стикеры, которые оживают.</p>
   <div class="cta-group">
-    <a href="https://family-chat-vscp.onrender.com" target="_blank" class="btn btn-primary">Открыть веб-версию</a>
-    <a href="#features" class="btn btn-ghost">Узнать больше</a>
+    <a href="https://artemvkmoroz-ux.github.io/azerta/" target="_blank" class="btn btn-primary">Открыть веб-версию</a>
+    <a href="Azerta.apk" download class="btn btn-ghost">Скачать APK</a>
   </div>
 
   <div class="phone-wrap">
@@ -581,12 +557,12 @@
         <div class="chat-header">
           <div class="avatar">A</div>
           <div>
-            <div class="chat-name">Aurora Team</div>
+            <div class="chat-name">Azerta Team</div>
             <div class="chat-status">● онлайн</div>
           </div>
         </div>
         <div class="messages">
-          <div class="msg in">Привет! Добро пожаловать в Aurora 🌌</div>
+          <div class="msg in">Привет! Добро пожаловать в Azerta 🌌</div>
           <div class="msg out">Вау, тут так красиво!</div>
           <div class="msg in">Попробуй отправить живой стикер 🎨</div>
           <div class="msg out">Уже пробую ✨</div>
@@ -596,10 +572,9 @@
   </div>
 </section>
 
-<!-- FEATURES -->
 <section id="features">
   <div class="section-title">
-    <h2>Почему Aurora?</h2>
+    <h2>Почему Azerta?</h2>
     <p>Мы переосмыслили мессенджер с нуля — чтобы общение было в удовольствие</p>
   </div>
 
@@ -637,29 +612,34 @@
   </div>
 </section>
 
-<!-- DOWNLOAD / WEB APP -->
 <section id="download" class="download">
   <div class="download-card">
-    <h2>Aurora уже доступен 🌐</h2>
-    <p>Никаких установок — просто открой в браузере и начни общаться. Работает на любом устройстве: телефоне, планшете или компьютере.</p>
+    <h2>Azerta уже доступна 🌐</h2>
+    <p>Открой в браузере или скачай APK для Android. Работает на любом устройстве: телефоне, планшете или компьютере.</p>
 
-    <a href="https://family-chat-vscp.onrender.com" target="_blank" class="web-btn">
-      <span>🚀</span>
-      Открыть веб-приложение
-    </a>
-
-    <div class="web-url">
-      <strong>https://family-chat-vscp.onrender.com</strong>
+    <div class="download-buttons">
+      <a href="https://artemvkmoroz-ux.github.io/azerta/" target="_blank" class="web-btn">
+        <span>🚀</span>
+        Открыть веб-приложение
+      </a>
+      <a href="Azerta.apk" download class="apk-btn">
+        <span>📱</span>
+        Скачать APK
+      </a>
     </div>
 
-    <div class="note">💡 Пока что доступен только в веб-версии</div>
+    <div class="web-url">
+      <strong>artemvkmoroz-ux.github.io/azerta/</strong>
+    </div>
+
+    <div class="note">💡 Доступно в веб-версии и в виде APK</div>
   </div>
 </section>
 
 <footer>
   <div class="logo">
     <div class="logo-icon">🌌</div>
-    Aurora
+    Azerta
   </div>
   <ul class="footer-links">
     <li><a href="#">О нас</a></li>
@@ -667,7 +647,7 @@
     <li><a href="#">Условия использования</a></li>
     <li><a href="#">Контакты</a></li>
   </ul>
-  <p>© 2025 Aurora Messenger. Все права защищены.</p>
+  <p>© 2026 Azerta Messenger. Все права защищены.</p>
 </footer>
 
 </body>
